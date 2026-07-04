@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A3D69D7D-1229-72CB-DB34-4BA4D97DBD80" name="Hubungan_Antar_UMKM">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:41:31 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Asosiasi" id="2185D436-AC03-98E6-3F33-B1C7C65D6AF8">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:42:23 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nama_Asosiasi" id="0A585E24-A5BF-90AA-5BCD-9C63073995CA">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:43:20 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Bidang_usaha" id="7A89BACB-642D-09D3-D671-3AF9954A9D7E">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:43:47 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Tahun_Dibentuk" id="D7347F77-6221-0A7B-6BA7-B7C23437FDEF">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:44:36 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="274F826A-3990-D474-511E-1B86725206FD" name="Hubungan_Antar_UMKM PK">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:43:14 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2185D436-AC03-98E6-3F33-B1C7C65D6AF8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

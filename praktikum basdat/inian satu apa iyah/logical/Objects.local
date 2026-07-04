@@ -1,0 +1,6 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="9DE643C6-6979-C4E5-1E4A-AA0B45843421" name="Mahasiswa" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="4CBB32DF-AF6E-1BB4-E5DD-92E354EAB685" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="5A6574E2-D2D7-F7D2-338A-3F0E03006CF0" name="Program_Studi" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="4CBB32DF-AF6E-1BB4-E5DD-92E354EAB685" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Relation" objectID="79011C42-9FD8-79EA-C67A-421651C173DA" name="Relation_1" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="4CBB32DF-AF6E-1BB4-E5DD-92E354EAB685" propertySourceId="9DE643C6-6979-C4E5-1E4A-AA0B45843421" propertyTargetId="5A6574E2-D2D7-F7D2-338A-3F0E03006CF0"/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

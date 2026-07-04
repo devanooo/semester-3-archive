@@ -1,0 +1,110 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1283C0F9-7890-2544-6E39-7201ADB9F47E" name="Data_Penduduk">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:06:30 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="NIK" id="701E82AE-5CDA-EEC6-4F76-5ECC274533A0">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:07:36 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama" id="FB0DF2B9-E8DA-7B57-8A0D-461815B6AE93">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:07:41 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>35</dataTypeSize>
+<ownDataTypeParameters>35,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Alamat" id="2A208702-B3D1-9C26-6958-DC6722440893">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:07:45 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tgl_lahir" id="204E91CC-E02A-AD35-A515-CA02C615F06B">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:07:48 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="jenis_kelamin" id="D54C2935-6E5E-B6C0-90FF-8727E2C64EFD">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:07:55 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="no_hp" id="397C92FD-B829-AF50-595C-E04A0CE82E04">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:08:02 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12</dataTypeSize>
+<ownDataTypeParameters>12,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="26F0858F-AFDB-4D62-826B-8C5D04AC6E26" name="Data_Penduduk PK">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:07:39 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>701E82AE-5CDA-EEC6-4F76-5ECC274533A0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

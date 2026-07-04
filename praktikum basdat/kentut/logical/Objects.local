@@ -1,0 +1,10 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="1268F297-BC06-5803-2928-0241B05CD863" name="produk" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9D91C025-DE0D-0D6B-F76A-4622CDDF3D83" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="1283C0F9-7890-2544-6E39-7201ADB9F47E" name="Data_Penduduk" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9D91C025-DE0D-0D6B-F76A-4622CDDF3D83" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="2647C53B-10A5-A096-A878-8D2891D875E5" name="Transaksi" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9D91C025-DE0D-0D6B-F76A-4622CDDF3D83" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="4F70CA00-36B2-E3C7-0B3F-28F6D2811BF2" name="Program_pendampingan_bantuan" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9D91C025-DE0D-0D6B-F76A-4622CDDF3D83" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="5AD80786-D313-20B3-10AC-8E14DB7168EE" name="UMKM" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9D91C025-DE0D-0D6B-F76A-4622CDDF3D83" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="97C63FE1-15E6-37F5-0E7F-D2567B41C609" name="Laporan_Keuangan" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9D91C025-DE0D-0D6B-F76A-4622CDDF3D83" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="A3D69D7D-1229-72CB-DB34-4BA4D97DBD80" name="Hubungan_Antar_UMKM" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="9D91C025-DE0D-0D6B-F76A-4622CDDF3D83" propertySourceId="" propertyTargetId=""/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="854309F9-1A2B-0FFA-3363-1FA7B0EE2F97" name="Bilboard">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:27:26 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="number" id="7B2AD398-40B4-9207-0A65-0030041C6A3A">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:27:33 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="size" id="D820A632-7DE2-796D-822D-3B7C1D4648AE">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:27:58 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="location" id="0C2F3583-0893-9E4F-EF80-79C4183F64CA">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:29:17 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="3904F90A-C62C-F72B-74E6-FF0D322F3758" name="Bilboard PK">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:27:56 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7B2AD398-40B4-9207-0A65-0030041C6A3A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

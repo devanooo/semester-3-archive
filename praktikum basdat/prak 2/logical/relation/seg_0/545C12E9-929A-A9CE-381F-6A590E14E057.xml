@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="has_ManyBook" directorySegmentName="seg_0" id="545C12E9-929A-A9CE-381F-6A590E14E057">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 03:58:50 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<sourceTransferable>false</sourceTransferable>
+<targetTransferable>false</targetTransferable>
+<sourcePk>FFF7372B-F6C2-1030-029C-50EA28403294</sourcePk>
+<targetPk>BECEB399-839E-56DD-8C1D-567277AA84A9</targetPk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>95A0726B-F0F9-7747-4568-EC99836B48E5</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>86C6B718-AEF5-A46A-65C9-6891E7FCEBDE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

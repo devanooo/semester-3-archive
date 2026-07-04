@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2647C53B-10A5-A096-A878-8D2891D875E5" name="Transaksi">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:19:07 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_TRANSAKSI" id="4DD3B9D0-1C7C-6D02-909D-1D2F76173638">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:19:14 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tanggal" id="50B28ED9-EFB3-1701-B1DF-B4073D2E502A">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:19:19 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pembeli" id="AE6AF1E7-3571-FBFA-B14F-09FDA48C0C99">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:22:30 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>35</dataTypeSize>
+<ownDataTypeParameters>35,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="produk_dibeli" id="4D935D71-FBC7-4656-FFAF-47BF5DC0A93A">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:23:21 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="jumlah" id="B827A603-6B29-7EF6-4497-C21594EC5D4D">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:19:32 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="total" id="B2C363DB-A00E-9BF7-EE69-DF356B69B2EA">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:19:37 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="015E5CA1-EDB0-616B-C49D-A037B1D3827D" name="Transaksi PK">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 04:20:09 UTC</createdTime>
+<ownerDesignName>kentut</ownerDesignName>
+<engineerTo>
+<item key="DB4FA1EC-21D8-7906-F53A-D9E391E240C3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4DD3B9D0-1C7C-6D02-909D-1D2F76173638</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

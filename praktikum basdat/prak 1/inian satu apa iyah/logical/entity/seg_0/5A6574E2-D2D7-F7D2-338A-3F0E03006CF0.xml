@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5A6574E2-D2D7-F7D2-338A-3F0E03006CF0" name="Program_Studi">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 03:36:43 UTC</createdTime>
+<ownerDesignName>inian satu apa iyah</ownerDesignName>
+<engineerTo>
+<item key="16762EC1-9FA4-3868-58E2-9CD61F10916A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_prodi" id="BC381A3C-14F5-6D0D-8AB9-A6BCA906E368">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 03:36:56 UTC</createdTime>
+<ownerDesignName>inian satu apa iyah</ownerDesignName>
+<engineerTo>
+<item key="16762EC1-9FA4-3868-58E2-9CD61F10916A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nama_prodi" id="CB0FAC70-F956-9795-A96C-7A3A44DDCA62">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 03:37:51 UTC</createdTime>
+<ownerDesignName>inian satu apa iyah</ownerDesignName>
+<engineerTo>
+<item key="16762EC1-9FA4-3868-58E2-9CD61F10916A" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="424A7448-AC9B-F44B-80F9-AF56DAF672A3" name="Program_Studi PK">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-15 03:39:07 UTC</createdTime>
+<ownerDesignName>inian satu apa iyah</ownerDesignName>
+<engineerTo>
+<item key="16762EC1-9FA4-3868-58E2-9CD61F10916A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>BC381A3C-14F5-6D0D-8AB9-A6BCA906E368</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

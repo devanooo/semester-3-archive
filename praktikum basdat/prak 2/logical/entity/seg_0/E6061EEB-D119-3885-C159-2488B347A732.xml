@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E6061EEB-D119-3885-C159-2488B347A732" name="Movie">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:30:45 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>854309F9-1A2B-0FFA-3363-1FA7B0EE2F97</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Title" id="86A2D017-4DC5-C354-95D6-1F3F510B0899">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:30:53 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Opening date" id="F0B8940A-80A4-DB41-0192-A81D9C0230DE">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:31:02 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0F1848A8-A06F-B58B-DCF9-7DBD99E17F80" name="Movie PK">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:30:59 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>86A2D017-4DC5-C354-95D6-1F3F510B0899</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

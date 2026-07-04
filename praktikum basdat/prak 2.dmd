@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="prak 2" id="6E8675B0-B71F-D5A2-D886-6E0113D55C6B" version="3.5">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 03:48:09 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>6E8675B0-B71F-D5A2-D886-6E0113D55C6B</designId>
+</OSDM_Design>

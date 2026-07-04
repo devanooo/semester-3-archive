@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_3" directorySegmentName="seg_0" id="DED2A0DA-88BC-FD4C-4B9D-180E92074A22">
+<createdBy>trest</createdBy>
+<createdTime>2025-09-22 04:53:26 UTC</createdTime>
+<ownerDesignName>prak 2</ownerDesignName>
+<engineerTo>
+<item key="F2C73817-294F-F52B-85A3-0F83A6D7A1C9" value="true"/>
+</engineerTo>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>854309F9-1A2B-0FFA-3363-1FA7B0EE2F97</sourceEntity>
+<targetEntity>DD5A02FF-8045-CB21-B8D7-85D47BFA8B70</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
